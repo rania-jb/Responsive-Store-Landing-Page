@@ -1,0 +1,256 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Playwrite+NZ+Guides&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+    margin: 0;
+    padding: 0;
+    font-family:Arial, Helvetica, sans-serif 
+}
+
+/*section nav*/
+header{
+    background-color: rgb(136, 110, 161);
+    position: sticky; /* Navbar reste collée */
+    top: 0; /* Collée à 0px du haut de la fenêtre */
+    z-index: 1000;  /* Toujours au-dessus du contenu */
+}
+header nav {
+    display: flex;            /* Active le modèle flexbox pour organiser les éléments horizontalement */
+    align-items: center;      /* Centre verticalement les éléments dans le nav */
+    justify-content: space-between; /* Espace maximum entre le logo et le menu */
+    padding: 10px 20px;       /* Espace intérieur autour du contenu du nav (haut/bas 10px, gauche/droite 20px) */
+}
+header nav .logo {
+    display: flex;            /* Active Flexbox pour le conteneur du logo */
+    align-items: center;      /* Centre verticalement l’image et le texte du logo */
+    justify-content: space-evenly; /* Répartit l’espace de façon égale entre l’image et le texte */
+}
+
+.logo-text{
+     font-weight: bold;
+     letter-spacing: 2px; /*espacement entre les lettres*/
+     font-size: 15px;
+     color: rgb(46, 3, 82);
+}
+
+.right-nav{
+    display: flex;
+    align-items: center;
+    width: auto; /* La largeur de l’élément s’adapte automatiquement à son contenu */
+}
+.right-nav ul {
+    display: flex;            /* Affiche les liens horizontalement */
+    justify-content: space-between; /* Distribue l’espace entre les éléments de façon égale */
+    gap: 15px;                /* Espace fixe de 15px entre chaque lien */
+    list-style: none;         /* Supprime les puces de la liste */
+    padding: 0;               /* Supprime le padding par défaut de la liste */
+    margin: 0;                /* Supprime la marge par défaut de la liste */
+}
+
+
+.right-nav ul a {
+    text-decoration: none;                 /* Supprime le soulignement des liens */
+    display: inline-block;                 /* Permet d’appliquer des marges et transformations correctement */
+    color: rgb(46, 3, 82);                 /* Couleur du texte des liens */
+    transition: transform 0.3s ease,       /* Animation douce lors des transformations */
+                color 0.3s ease;           /* Animation douce lors du changement de couleur */
+}
+
+
+.right-nav ul a:hover{
+    text-decoration: none;
+    color: rgb(205, 194, 214);
+    transform: translateY(-5px); /* remonte le lien de 5px */
+   
+}
+
+/* section hero */
+.hero {
+    display: flex;
+    justify-content: center; /* centre verticalement */
+    align-items: center; /* centre horizontalement */
+    text-align: center; /* pour le texte des h1 et p */
+    height: 400px; 
+    background-image: url("https://images.unsplash.com/photo-1587293852689-4afe498f1450?q=80&w=872&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"); 
+    background-color: #1a102963; 
+    background-size: cover; /* L’image couvre toute la section sans déformation */
+    background-position: center; /* Centre l’image de fond */
+    background-blend-mode: overlay; /* Mélange l’image et la couleur de fond pour un effet sombre */
+     /* Effet de masque wavy en bas de la section */
+    --mask:
+    radial-gradient(34.99px at 50% calc(100% - 48px), #000 99%, #0000 101%) calc(50% - 60px) 100%/120px 100%,
+    radial-gradient(34.99px at 50% calc(100% + 18px), #0000 99%, #000 101%) 50% calc(100% - 30px)/120px 100% repeat-x;
+    -webkit-mask: var(--mask);
+    mask: var(--mask);
+}
+
+.hero div {
+    display: flex;
+    flex-direction: column; /* empile h1, p, bouton verticalement */
+    justify-content: center; /* centre verticalement */
+    align-items: center;     /* centre horizontalement */
+    text-align: center;
+    gap: 20px; /* espace entre h1, p et bouton */
+}
+.hero h1{
+    color: rgb(248, 243, 248);
+    font-size: 40px;
+    letter-spacing: 2px;
+}
+.hero p{
+    color: rgb(250, 238, 238);
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* Bouton de la section Hero */
+.button1{
+    text-decoration: none;
+    border-radius: 10px;
+    width: 130px;
+    height: 60px;
+    color: white;
+    display: flex;               /* pour centrer le texte à l’intérieur */
+    justify-content: center;     
+    align-items: center;         
+    font-size: 16px;
+    background: linear-gradient(120deg,rgb(67, 4, 184),rgb(94, 76, 109));
+    transition: background 0.3s ease, transform 0.3s ease; /* Animation douce du fond et des transformations */
+}
+
+.button1:hover {
+    background-color: darkviolet;
+    transform: translateY(-3px); /* Déplace l’élément de 3px vers le haut */
+}
+
+/*section produit*/
+#produits{
+ height: auto;   
+}
+
+#produits h2{
+    color: rgb(75, 2, 90);
+    font-family: "Dancing Script", cursive;
+    font-weight: bold;
+    font-size: 45px;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgb(0,0,0);
+    
+}
+.card-title:hover{
+    color: rgb(229 70 70 );
+}
+.card-img-top {
+    height: 200px; 
+    object-fit: cover; /* coupe l’image proprement sans la déformer */
+}
+.card-body {
+    display: flex;
+    flex-direction: column; /* Dispose les éléments enfants verticalement (en colonne) */
+}
+
+.card {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(6px); /* Floute légèrement l’arrière-plan derrière la carte */
+    background: rgba(255, 255, 255, 0.7);
+    transition: 0.3s ease;
+    
+}
+
+.card:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.6);
+    background: rgba(255, 255, 255, 0.9);
+    transform: translateY(-8px);
+}
+
+.button{
+    background-color: rgb(126, 7, 100);
+    box-shadow:0 5px 15px rgba(0, 0, 0, 0.6) ;
+    border-radius: 0px;
+    text-decoration: none;
+    width: 170px;
+    height: 40px;
+    color: white;
+    display: flex;               /* pour centrer le texte à l’intérieur */
+    justify-content: center;     
+    align-items: center;         
+    font-size: 16px;
+    margin-top: auto; 
+    align-self: center; /* centre horizontalement */
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+/*section contact*/
+.contact{
+    background-color: #e4d6fc;  ;
+}
+#contact h2{
+    color: rgb(75, 2, 90);
+    font-family: "Dancing Script", cursive;
+    font-weight: bold;
+    font-size: 45px;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgb(0,0,0);
+}
+
+#contact .form-control:focus {
+    border-color: rgb(67, 4, 184)  ;
+    box-shadow: 0 0 0 0.25rem rgb(163, 124, 236);  
+}
+
+/* Small devices (576px - 768px) */
+@media (min-width: 576px) and (max-width: 768px) {
+    .logo-text {
+        font-size: 13px;
+        padding: 6px;
+    }
+    .right-nav ul a {
+        font-size: 13px;
+        padding: 4px 8px;
+    }
+    .right-nav ul {
+        gap: 8px;
+    }
+}
+
+/* Medium devices (768px - 992px) */
+@media (min-width: 768px) and (max-width: 992px) {
+    .logo-text {
+        font-size: 14px;
+        padding: 8px;
+    }
+    .right-nav ul a {
+        font-size: 14px;
+        padding: 5px 10px;
+    }
+    .right-nav ul {
+        gap: 10px;
+    }
+}
+
+/* Large devices (992px - 1200px) */
+@media (min-width: 992px) and (max-width: 1200px) {
+    .logo-text {
+        font-size: 15px;
+        padding: 10px;
+    }
+    .right-nav ul a {
+        font-size: 14px;
+        padding: 6px 12px;
+    }
+    .right-nav ul {
+        gap: 12px;
+    }
+}
+
+/* Extra large devices (1200px et +) */
+@media (min-width: 1200px) {
+    .logo-text {
+        font-size: 16px;
+        padding: 10px;
+    }
+    .right-nav ul a {
+        font-size: 15px;
+        padding: 6px 15px;
+    }
+    .right-nav ul {
+        gap: 15px;
+    }
+}
