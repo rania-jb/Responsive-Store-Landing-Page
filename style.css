@@ -194,6 +194,33 @@ header nav .logo {
     border-color: rgb(67, 4, 184)  ;
     box-shadow: 0 0 0 0.25rem rgb(163, 124, 236);  
 }
+/*section chiffres */
+#chiffre h2{
+    color: rgb(75, 2, 90);
+    font-family: "Dancing Script", cursive;
+    font-weight: bold;
+    font-size: 45px;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgb(0,0,0);
+}
+#chiffre p {
+    color: black; 
+}
+
+ 
+.stat-box {
+    background: rgba(148, 89, 243, 0.15);
+    backdrop-filter: blur(6px); 
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: transform 0.3s ease, background 0.3s ease;
+    color: #000;
+}
+
+.stat-box:hover {
+    transform: translateY(-8px);
+    background: rgb(160, 145, 145);
+}
+
 
 /* Small devices (576px - 768px) */
 @media (min-width: 576px) and (max-width: 768px) {
